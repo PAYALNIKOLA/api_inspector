@@ -1,0 +1,29 @@
+name: api_inspector
+description: In-app API debugging and network inspection toolkit for Flutter with Dio and http support, request history, redaction, notifications and a floating inspector button.
+version: 0.4.0
+repository: https://github.com/PAYALNIKOLA/api_inspector
+issue_tracker: https://github.com/PAYALNIKOLA/api_inspector/issues
+topics:
+  - network
+  - debugging
+  - dio
+  - http
+  - inspector
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+  flutter: '>=3.41.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.11.1
+  http: ^1.3.0
+  flutter_local_notifications: ^18.0.1
+  quick_actions: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
