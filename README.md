@@ -18,7 +18,7 @@ Reusable in-app API inspector for Flutter applications.
 1. `pubspec.yaml`
    ```yaml
    dependencies:
-     api_inspector: ^0.4.0
+     api_inspector: ^0.1.0
    ```
 2. `main()` (after `WidgetsFlutterBinding.ensureInitialized()`, before any API call):
    ```dart
@@ -49,7 +49,7 @@ When `enabled` is false nothing is captured, no notification is shown and no sho
 
 ```yaml
 dependencies:
-  api_inspector: ^0.4.0
+  api_inspector: ^0.1.0
 ```
 
 Or run `flutter pub add api_inspector`.
